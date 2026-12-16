@@ -1,0 +1,15 @@
+$ sw_vers -productVersion; uname -m; sysctl -n hw.ncpu hw.memsize machdep.cpu.brand_string
+27.3
+arm64
+10
+16 GB
+Apple M1 Pro
+$ clang++ --version | head -1
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+$ cmake --version | head -1   # package-local: project/toolchain/.venv (pip wheel)
+cmake version 4.5.1
+$ python3 --version
+Python 3.14.0
+$ which pkg-config opencv_version brew-opencv
+pkg-config: not installed
+Homebrew opencv: not installed (left that way)

@@ -1,0 +1,60 @@
+$ cmake -S . -B build -DOpenCV_DIR=<opencv-install>/lib/cmake/opencv4
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: ~/…/self-driving-sim-cpp/project/v2/build
+$ cmake --build build
+[100%] Built target jk_drivesim_v2
+$ grep CMAKE_BUILD_TYPE build/CMakeCache.txt
+CMAKE_BUILD_TYPE:STRING=Release
+$ grep CXX_FLAGS build/CMakeFiles/jk_drivesim_v2.dir/flags.make
+CXX_FLAGSarm64 = -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra
+CXX_FLAGS = -O3 -DNDEBUG -std=gnu++17 -arch arm64 -Wall -Wextra
+$ ./build/jk_drivesim_v2 --no-window --frames 600 --record output/demo_seed7.mp4
+recording to output/demo_seed7.mp4
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+OpenCV: AVF: waiting to write video data.
+frames 600, collisions 0
+$ ffprobe output/demo_seed7.mp4
+codec_name=h264
+width=960
+height=540
+r_frame_rate=30/1
+nb_frames=600
+size 1349620 bytes
+$ ./build/jk_drivesim_v2 --bogus
+unknown option --bogus
+exit 2

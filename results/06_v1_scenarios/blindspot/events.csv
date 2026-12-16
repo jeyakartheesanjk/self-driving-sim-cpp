@@ -1,0 +1,3 @@
+frame,event,detail
+48,collision,ego x 219
+668,target lane 0 -> 1,AVOID

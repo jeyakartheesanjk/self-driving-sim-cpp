@@ -1,0 +1,2 @@
+$ ./build/jk_drivesim     # stopped by my harness after 6 s (the program only exits on Q, Esc or a window key)
+exit 124  (124 = stopped by timeout, i.e. it was still running)

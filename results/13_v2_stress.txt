@@ -1,0 +1,11 @@
+clean                              recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+dusk (brightness x0.6)             recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+bright sun (x1.3 +30)              recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+sensor noise (sigma 12)            recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+heavy noise (sigma 30)             recall 100.0%  false+  1107  decision changed    1/900  lanes ok  900  lines 4.00  centers 3.00
+motion blur (7 px)                 recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+shadow band (rows 250-330 x0.45)   recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+haze (x0.5 +70)                    recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+JPEG quality 25                    recall 100.0%  false+     0  decision changed    2/900  lanes ok  900  lines 4.00  centers 3.00
+pink flower bed on the grass       recall 100.0%  false+     0  decision changed    0/900  lanes ok  900  lines 4.00  centers 3.00
+red car ahead in the ego lane      recall 100.0%  false+     0  decision changed  841/900  lanes ok  900  lines 4.00  centers 3.00 cruise into it 0

@@ -1,0 +1,47 @@
+# MINE: aggregated from 06-14 by tools/summarize.py (full numbers in 15_summary.json)
+
+200 seeds x 1800 frames            script (V1)     my V2
+  collision_events                           0             0
+  collision_frames                           0             0
+  seeds_with_collision                       0             0
+  pct_cruise                            58.437         1.944
+  pct_follow                             0.000        94.944
+  pct_avoid                              0.317         3.111
+  pct_brake                             41.246         0.000
+  mean_speed                             2.260         1.966
+  lane_changes                             941           400
+  flip_backs_30f                             0             0
+  recall_pct                            97.635        96.470
+  missed                                 19470         30160
+  missed_overlapping_another_car         18497         26740
+  false_positives                            0           396
+  lane_wrong                                 0             0
+  frames_with_4_lines_pct                0.000       100.000
+  line_count_mode                            6             4
+  mean_perception_ms                     5.500         7.624
+
+scenarios (900 frames)  collision frames V1/V2, missed V1/V2, false+ V1/V2, mode V1 -> V2
+  default       0 / 0        0 / 0        0 / 0     cruise -> follow
+  clear         0 / 0        0 / 0        0 / 0     cruise -> cruise
+  reset         0 / 0        0 / 0        0 / 0     cruise -> follow
+  ahead         0 / 0        0 / 0        0 / 0     cruise -> cruise
+  blocked       0 / 0        0 / 0        0 / 0     cruise -> follow
+  blindspot   622 / 0        0 / 0        0 / 0     cruise -> cruise
+  stopped       0 / 0        0 / 0        0 / 0     cruise -> cruise
+  wall          0 / 0        0 / 0        0 / 0     brake -> follow
+  overtaker    35 / 0        0 / 0        0 / 0     cruise -> cruise
+  twin          0 / 0      397 / 397      0 / 0     cruise -> cruise
+
+stress test (900 frames each)       false+ V1 / V2a / V2   decision changed V1 / V2a / V2   lanes ok V1 / V2a / V2
+  clean                              0 / 0 / 0          0 / 0 / 0          0 / 900 / 900
+  dusk (brightness x0.6)             0 / 0 / 0          0 / 0 / 0          0 / 900 / 900
+  bright sun (x1.3 +30)              0 / 0 / 0          0 / 0 / 0          0 / 900 / 900
+  sensor noise (sigma 12)            0 / 0 / 0          0 / 0 / 0          0 / 0 / 900
+  heavy noise (sigma 30)             0 / 1144 / 1107    5 / 0 / 1          0 / 0 / 900
+  motion blur (7 px)                 0 / 0 / 0          0 / 0 / 0          0 / 900 / 900
+  shadow band (rows 250-330 x0.45)   0 / 3600 / 0       0 / 37 / 0         0 / 900 / 900
+  haze (x0.5 +70)                    0 / 0 / 0          0 / 0 / 0          0 / 900 / 900
+  JPEG quality 25                    0 / 0 / 0          0 / 2 / 2          0 / 900 / 900
+  pink flower bed on the grass       900 / 0 / 0        131 / 0 / 0        0 / 900 / 900
+  red car ahead in the ego lane      0 / 0 / 0          0 / 841 / 841      0 / 900 / 900
+                                     cruise into the red car: 485 / 0 / 0

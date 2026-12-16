@@ -1,0 +1,52 @@
+# OpenCV 4.14.0, built from source inside the package (MINE: a summary of the raw configure/build/install logs;
+# the raw logs held absolute paths of this machine, so they are summarised here and then deleted)
+
+source:   opencv-4.14.0.tar.gz (GitHub release archive) -> project/third_party/opencv-4.14.0
+build:    project/third_party/opencv-build      install: project/third_party/opencv-install
+
+configure flags (MINE: only what the script uses: core, imgproc, imgcodecs, highgui, videoio):
+  -DCMAKE_BUILD_TYPE=Release -DBUILD_LIST=core,imgproc,imgcodecs,highgui,videoio
+  -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF -DBUILD_EXAMPLES=OFF -DBUILD_opencv_apps=OFF -DBUILD_opencv_python3=OFF
+  -DWITH_FFMPEG=OFF -DWITH_TIFF=OFF -DWITH_WEBP=OFF -DWITH_OPENEXR=OFF -DWITH_OPENJPEG=OFF -DWITH_AVIF=OFF ... (see README)
+  -DBUILD_ZLIB=ON -DBUILD_PNG=ON -DBUILD_JPEG=ON -DOPENCV_GENERATE_PKGCONFIG=ON
+
+from the configure log:
+-- KLEIDICV: Downloading kleidicv-26.03.tar.gz from https://gitlab.arm.com/kleidi/kleidicv/-/archive/26.03/kleidicv-26.03.tar.gz
+-- ADE: Downloading v0.1.2e.zip from https://github.com/opencv/ade/archive/v0.1.2e.zip
+-- General configuration for OpenCV 4.14.0 =====================================
+--     C++ standard:                11
+--     C++ Compiler:                /usr/bin/c++  (ver 21.0.0.21000401)
+--     To be built:                 core highgui imgcodecs imgproc videoio
+--     Disabled:                    world
+--     Unavailable:                 java python2 python3 ts
+--   GUI:                           COCOA
+--     Cocoa:                       YES
+--     ZLib:                        build (ver 1.3.2)
+--     JPEG:                        build-libjpeg-turbo (ver 3.1.2-70)
+--     PNG:                         build (ver 1.6.57)
+--     AVFoundation:                YES
+--   Parallel framework:            GCD
+--     Custom HAL:                  YES (carotene (ver 0.0.1) KleidiCV (ver 26.03))
+-- Configuring done (28.2s)
+-- Generating done (0.3s)
+
+from the build log:
+  compile steps (Building C/CXX object): 492
+  ld: warning: ignoring duplicate libraries: '../../3rdparty/lib/libkleidicv.a', '../../3rdparty/lib/libkleidicv_hal.a', '../../3rdparty/lib/libkleidicv_thread.a', '../../3rdparty/lib/libtegra_hal.a'
+  [ 77%] Built target opencv_core
+  ld: warning: ignoring duplicate libraries: '../../3rdparty/lib/libkleidicv.a'
+  [ 91%] Built target opencv_imgproc
+  ld: warning: ignoring duplicate libraries: '../../3rdparty/lib/libkleidicv.a'
+  [ 96%] Built target opencv_imgcodecs
+  ld: warning: ignoring duplicate libraries: '../../3rdparty/lib/libkleidicv.a'
+  [ 98%] Built target opencv_videoio
+  ld: warning: ignoring duplicate libraries: '../../3rdparty/lib/libkleidicv.a'
+  [100%] Built target opencv_highgui
+
+from the install log:
+  files installed: 217
+  opencv-install/lib/libopencv_core.dylib
+  opencv-install/lib/libopencv_imgproc.dylib
+  opencv-install/lib/libopencv_imgcodecs.dylib
+  opencv-install/lib/libopencv_videoio.dylib
+  opencv-install/lib/libopencv_highgui.dylib

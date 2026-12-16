@@ -1,0 +1,10 @@
+$ grep CXX_FLAGS build/CMakeFiles/jk_drivesim.dir/flags.make
+CXX_FLAGS = -std=gnu++17 -arch arm64
+# no -O flag: CMAKE_BUILD_TYPE is empty, and --config Release only applies to multi-config generators (Xcode, Visual Studio)
+# MINE: the same file with warnings turned on (OpenCV headers as system headers, so only main.cpp is reported)
+$ clang++ -std=c++17 -Wall -Wextra -Wconversion -fsyntax-only -isystem <opencv include> src/main.cpp
+src/main.cpp:120:33: warning: implicit conversion from 'int' to 'float' may lose precision [-Wimplicit-int-float-conversion]
+src/main.cpp:278:45: warning: implicit conversion from 'value_type' (aka 'int') to 'float' may lose precision [-Wimplicit-int-float-conversion]
+src/main.cpp:527:19: warning: implicit conversion from 'int' to 'float' may lose precision [-Wimplicit-int-float-conversion]
+src/main.cpp:15:15: warning: unused variable 'ROAD_BOTTOM_Y' [-Wunused-const-variable]
+warnings in main.cpp: 4

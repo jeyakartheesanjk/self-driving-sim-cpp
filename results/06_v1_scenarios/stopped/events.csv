@@ -1,0 +1,4 @@
+frame,event,detail
+13,target lane 1 -> 0,AVOID
+184,target lane 0 -> 1,AVOID
+526,target lane 1 -> 0,AVOID

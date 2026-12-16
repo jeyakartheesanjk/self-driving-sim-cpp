@@ -1,0 +1,36 @@
+$ python tools/assemble_script.py Script.txt jk-drivesim
+CMakeLists.txt: script lines 183-195
+src/main.cpp: 19 sections, 661 script lines, verbatim
+   224- 251  section 1: includes, constants, state
+   261- 310  section 2: road renderer
+   326- 352  ego vehicle
+   370- 426  obstacle rendering
+   434- 440  initial traffic
+   446- 457  traffic update
+   486- 490  lane info
+   496- 609  lane detector
+   621- 641  draw detected lanes
+   663- 667  detected object
+   673- 742  object detector
+   748- 770  draw boxes
+   802- 815  drive mode
+   823- 827  lane estimation
+   833- 852  occupancy check
+   858- 900  decision agent
+   926- 963  controller
+   994-1048  HUD
+  1054-1120  main
+$ wc -l src/main.cpp
+679 src/main.cpp
+$ cmake -S . -B build -DOpenCV_DIR=<opencv-install>/lib/cmake/opencv4
+-- Build files have been written to: ~/…/self-driving-sim-cpp/project/jk-drivesim/build
+$ cmake --build build --config Release
+[ 50%] Building CXX object CMakeFiles/jk_drivesim.dir/src/main.cpp.o
+[100%] Linking CXX executable jk_drivesim
+[100%] Built target jk_drivesim
+exit 0
+# build took 1.2 s
+$ grep CMAKE_BUILD_TYPE build/CMakeCache.txt
+CMAKE_BUILD_TYPE:STRING=
+$ ls -l build/jk_drivesim
+-rwxr-xr-x@ 182136 build/jk_drivesim

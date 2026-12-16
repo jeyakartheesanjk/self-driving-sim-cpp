@@ -1,0 +1,8 @@
+frame,event,detail
+263,target lane 0 -> 1,AVOID
+267,target lane 1 -> 2,AVOID
+450,reset (R),
+450,target lane 2 -> 0,AVOID
+450,frame after reset vs frame 0: differing pixels,0
+713,target lane 0 -> 1,AVOID
+717,target lane 1 -> 2,AVOID

@@ -1,0 +1,13 @@
+[
+ {"perturbation": "clean", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 0},
+ {"perturbation": "dusk (brightness x0.6)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 2, "mean_lane_centers": 1, "cruise_into_red_car": 0},
+ {"perturbation": "bright sun (x1.3 +30)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 0},
+ {"perturbation": "sensor noise (sigma 12)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 0},
+ {"perturbation": "heavy noise (sigma 30)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 5, "lanes_correct_frames": 0, "mean_lines": 21.1389, "mean_lane_centers": 20.1389, "cruise_into_red_car": 0},
+ {"perturbation": "motion blur (7 px)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 5.98222, "mean_lane_centers": 4.98222, "cruise_into_red_car": 0},
+ {"perturbation": "shadow band (rows 250-330 x0.45)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 4, "mean_lane_centers": 3, "cruise_into_red_car": 0},
+ {"perturbation": "haze (x0.5 +70)", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 0},
+ {"perturbation": "JPEG quality 25", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00222, "mean_lane_centers": 5.00222, "cruise_into_red_car": 0},
+ {"perturbation": "pink flower bed on the grass", "frames": 900, "visible": 2105, "found": 2105, "false_positives": 900, "decision_changed": 131, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 0},
+ {"perturbation": "red car ahead in the ego lane", "frames": 900, "visible": 3005, "found": 2105, "false_positives": 0, "decision_changed": 0, "lanes_correct_frames": 0, "mean_lines": 6.00111, "mean_lane_centers": 5.00111, "cruise_into_red_car": 485}
+]

@@ -1,0 +1,34 @@
+$ mkdir jk-drivesim && cd jk-drivesim && mkdir src && touch CMakeLists.txt && touch src/main.cpp
+# CMakeLists.txt: the script lines 183-195, written by tools/assemble_script.py (main.cpp still empty)
+CMakeLists.txt: script lines 183-195
+$ cmake -S . -B build
+    OpenCV.cps
+    opencv.cps
+    OpenCVConfig.cmake
+    opencv-config.cmake
+
+  Add the installation prefix of "OpenCV" to CMAKE_PREFIX_PATH or set
+  "OpenCV_DIR" to a directory containing one of the above files.  If "OpenCV"
+  provides a separate development package or SDK, be sure it has been
+  installed.
+
+
+-- Configuring incomplete, errors occurred!
+exit 1
+# the OpenCV here is a local build, so CMake needs to be told where it is (the script's appendix D, item 1):
+$ cmake -S . -B build -DOpenCV_DIR=<package>/project/third_party/opencv-install/lib/cmake/opencv4
+-- Found OpenCV: ~/…/self-driving-sim-cpp/project/third_party/opencv-install (found version "4.14.0")
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ~/…/self-driving-sim-cpp/project/jk-drivesim/build
+exit 0
+$ cmake --build build --config Release   # main.cpp is still empty
+Undefined symbols for architecture arm64:
+  "_main", referenced from:
+      <initial-undefines>
+ld: symbol(s) not found for architecture arm64
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+make[2]: *** [jk_drivesim] Error 1
+make[1]: *** [CMakeFiles/jk_drivesim.dir/all] Error 2
+make: *** [all] Error 2
+exit 2
